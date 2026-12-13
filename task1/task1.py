@@ -19,6 +19,7 @@ def run(r, filename):
     for n in [1000, 10000, 100000, 1000000]:
         for run_no in range(1, 11):
             hits, p, pi = simulate(n, r)
+            print(n, run_no, p, pi)
             writer.writerow([n, run_no, hits, p, pi])
     file.close()
 
